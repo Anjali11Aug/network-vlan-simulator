@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Network VLAN Monitor</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Network VLAN Monitoring Dashboard</h1>
+
+    <!-- Devices Summary -->
+    <div class="card">
+        <h2>Connectivity Status</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Source</th>
+                    <th>Destination</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                {% for r in results %}
+                <tr>
+                    <td>{{ r.src }}</td>
+                    <td>{{ r.dst }}</td>
+
+                    {% if "FAILED" in r.result %}
+                        <td><span class="badge fail">Blocked</span></td>
+                    {% else %}
+                        <td><span class="badge success">{{ r.result }}</span></td>
+                    {% endif %}
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+
+
+    <!-- Config Section -->
+    <div class="card">
+        <h2>Generated Switch Configuration</h2>
+
+        <pre class="config-box">{{ config }}</pre>
+    </div>
+
+</div>
+
+</body>
+</html>

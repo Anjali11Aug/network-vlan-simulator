@@ -1,0 +1,90 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f5f7fb;
+    padding: 40px;
+    color: #333;
+}
+
+/* Layout */
+.container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Headings */
+h1 {
+    text-align: center;
+    margin-bottom: 35px;
+    font-weight: 600;
+}
+
+h2 {
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+/* Card style */
+.card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    background-color: #2f80ed;
+    color: white;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f4f8;
+}
+
+/* Status badges */
+.badge {
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.success {
+    background-color: #d4edda;
+    color: #1b7e34;
+}
+
+.fail {
+    background-color: #f8d7da;
+    color: #b02a37;
+}
+
+/* Config box */
+.config-box {
+    background: #1e1e1e;
+    color: #00ff88;
+    padding: 15px;
+    border-radius: 8px;
+    font-family: Consolas, monospace;
+    font-size: 13px;
+    overflow-x: auto;
+}

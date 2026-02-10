@@ -1,0 +1,9 @@
+devices:
+  - name: PC1
+    vlan: 10
+  - name: PC2
+    vlan: 10
+  - name: PC3
+    vlan: 20
+  - name: PC4
+    vlan: 20
